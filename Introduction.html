@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" type="text/css" href="css/Intro.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <title>Introduction</title>
+    <meta property="og:title" content="Sushmitha Injeti | Portfolio" />
+    <meta property="og:description" content="Dive into My Digital Canvas" />
+    <meta property="og:type" content="website" />
+</head>
+
+<body>
+
+<header>
+
+    <div class="grid-gradient-bg"></div>
+    <div class="grid-lines"></div>
+
+    <div class="header-content">
+
+        <div class="container-fluid">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-12 col-md-6 text-center">
+
+                    <div data-aos="fade-up" class="intro-text">
+
+                        <h3>Hey, There!</h3>
+
+                        <h1 class="line-1 anim-typewriter">
+                            I'm Sushmitha Injeti
+                        </h1>
+
+                        <p>Full-Stack Developer &amp; Open Source Contributor</p>
+
+                        <div class="social-icons">
+
+                            <a href="https://github.com/sushmithainjeti" target="_blank" class="icon">
+                                <ion-icon name="logo-github"></ion-icon>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/sushmitha-injeti-123476284" target="_blank" class="icon">
+                                <ion-icon name="logo-linkedin"></ion-icon>
+                            </a>
+
+                            <a href="mailto:sushmithainjeti529@gmail.com" target="_blank" class="icon">
+                                <ion-icon name="mail-unread-outline"></ion-icon>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</header>
+
+<section class="Myself">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12 col-sm-2 col-md-2">
+                <div class="col span-1-of-2">
+                    <div data-aos="fade-right">
+                        <div class="text">
+                            <h1>About Me.</h1>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-2 col-sm-2 col-md-2">
+                    <div data-aos="zoom-in">
+                        <div class="text">
+                            <div class="container">
+                                <p>
+I'm Sushmitha Injeti, a Full-Stack Software Engineer and open source contributor to CERN's InvenioRDM, Kubernetes SIGs, and Ansible. I build with Python, JavaScript, React, and Node.js, and work with Docker, Kubernetes, and CI/CD. <br>I hold a B.Tech in Computer Science &amp; Engineering from Vignan's Institute of Information Technology and work as a Systems Engineer Trainee at Infosys. <br>I'm looking for Software Engineer or Full-Stack Developer roles focused on scalable, cloud-native applications.
+</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <a class="Hire" href="Sushmitha_Injeti_Resume.pdf" target="_blank">
+        <ion-icon name="document-text-outline"></ion-icon>
+        Resume
+    </a>
+
+    </section>
+
+<section class="wave"></section>
+
+<section class="card-profile">
+    <div class="card">
+        <div class="face front">
+            <h7>Flip around</h7>
+        </div>
+        <div class="face back">
+            <a class="Fliping-it" href="Page-2.html"> Let's <br>Start <br> → </a>
+        </div>
+    </div>
+</section>
+
+<script>
+    AOS.init({
+        duration: 2000,
+        offset: 200,
+    });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<!-- ================= INTERACTIVE PARTICLE BACKGROUND ================= -->
+<canvas id="particles"></canvas>
+<style>
+    #particles {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 0;
+        pointer-events: none;
+    }
+    
+    header, .Myself, .card-profile {
+        background-color: transparent !important;
+    }
+    
+    .grid-gradient-bg { z-index: 1 !important; }
+    .grid-lines       { z-index: 2 !important; }
+    .header-content   { position: relative; z-index: 3 !important; }
+    .container-fluid, .card, .wave { position: relative; z-index: 3 !important; }
+</style>
+
+<script>
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let W, H, parts = [];
+
+    function resize() {
+      W = canvas.width = window.innerWidth;
+      H = canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    function makePart() {
+      return {
+        x: Math.random() * W,
+        y: Math.random() * H,
+        vx: (Math.random() - .5) * .5,
+        vy: (Math.random() - .5) * .5,
+        r: Math.random() * 1.5 + .5,
+        a: Math.random() * .6 + .1,
+        color: Math.random() < .15 ? '#007faf' : '#00e6e9'
+      };
+    }
+
+    for (let i = 0; i < 110; i++) parts.push(makePart());
+
+    let mouseX = 0, mouseY = 0;
+    document.addEventListener('mousemove', e => { mouseX = e.clientX; mouseY = e.clientY; });
+
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+
+      parts.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+
+        if (p.x < 0) p.x = W;
+        if (p.x > W) p.x = 0;
+        if (p.y < 0) p.y = H;
+        if (p.y > H) p.y = 0;
+
+        const dx = p.x - mouseX, dy = p.y - mouseY;
+        const d = Math.sqrt(dx * dx + dy * dy);
+        
+        if (d < 150) {
+          const f = .5 / d;
+          p.vx += dx * f;
+          p.vy += dy * f;
+        }
+
+        p.vx *= .999;
+        p.vy *= .999;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = p.a;
+        ctx.fill();
+      });
+
+      ctx.globalAlpha = 1;
+      for (let i = 0; i < parts.length; i++) {
+        for (let j = i + 1; j < parts.length; j++) {
+          const dx = parts[i].x - parts[j].x;
+          const dy = parts[i].y - parts[j].y;
+          const d = Math.sqrt(dx * dx + dy * dy);
+
+          if (d < 120) {
+            ctx.beginPath();
+            ctx.moveTo(parts[i].x, parts[i].y);
+            ctx.lineTo(parts[j].x, parts[j].y);
+            ctx.strokeStyle = `rgba(0, 230, 233, ${.15 * (1 - d / 120)})`;
+            ctx.lineWidth = .5;
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(draw);
+    }
+
+    draw();
+</script>
+<!-- ================= END - INTERACTIVE PARTICLE BACKGROUND ================= -->
+</body>
+</html>

@@ -1,0 +1,442 @@
+@import url('https://fonts.googleapis.com/css?family=Quicksand');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body { 
+    background-color: #333; 
+}
+
+.row:before,
+.row:after {
+    content: "";
+    display: table;
+}
+
+.row:after {
+    clear: both;
+}
+
+@media only screen and (max-width: 480px) {
+    .span-2-of-2 { width: 100%; }
+    .span-1-of-2 { width: 100%; }
+}
+
+/* =====================
+   HEADER
+   ===================== */
+
+header {
+    position: relative;
+    overflow: hidden;
+    background-color: #333;
+    color: white;
+    min-height: 85vh;
+    padding: 80px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Gradient glow layer */
+.grid-gradient-bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at top right,
+        rgba(0, 127, 175, 0.30),
+        transparent 45%
+    );
+    z-index: 0;
+}
+
+/* Grid layer */
+.grid-lines {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    z-index: 1;
+}
+
+/* Gradient headline */
+header .intro-text h1 {
+    font-family: sans-serif;
+    font-size: clamp(2.5rem, 8vw, 6rem); /* Fluid scaling instead of fixed px */
+    padding: 0.5rem;
+    background: linear-gradient(to top, #007faf, #00e6e9);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-fill-color: transparent;
+    letter-spacing: 3px;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+/* White secondary headline */
+header .intro-text h3 {
+    font-family: sans-serif;
+    font-size: clamp(2rem, 6vw, 5rem); /* Fluid scaling */
+    padding: 0.5rem;
+    background: white;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-fill-color: transparent;
+    letter-spacing: 3px;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+/* Subtitle paragraph */
+header .intro-text p {
+    font-family: 'Quicksand', sans-serif;
+    font-size: clamp(0.9rem, 2.5vw, 1.5rem); /* Fluid scaling */
+    color: #ddd;
+    margin-top: 0.75rem;
+    font-weight: 300;
+}
+
+/* Intro text highlight span */
+.intro-text h1 span {
+    color: #007faf;
+}
+
+/* Typewriter line */
+.line-1 {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #00e6e9;
+    font-family: 'Quicksand', sans-serif;
+    font-size: clamp(0.9rem, 2.5vw, 1.5em);
+    animation: typing 4s steps(30, end), blink 0.5s step-end infinite;
+    max-width: 100%; /* Prevent overflow on small screens */
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to   { width: 100%; }
+}
+
+@keyframes blink {
+    from, to { border-color: transparent; }
+    50%       { border-color: #00e6e9; }
+}
+
+/* Animation effects */
+[data-aos="fade-up"] {
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeUpAnimation 1.5s forwards;
+}
+
+@keyframes fadeUpAnimation {
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.social-icons .icon ion-icon {
+    font-size: 45px;
+    transition: transform 0.3s ease, color 0.3s ease;
+    color: #fff;
+    text-decoration: none;
+}
+
+.social-icons .icon:hover ion-icon {
+    transform: scale(1.2);
+    color: #007faf;
+}
+
+.social-icons .icon {
+    text-decoration: none;
+}
+
+/* =====================
+   ABOUT / MYSELF
+   ===================== */
+
+.Myself {
+    height: auto;
+    width: auto;
+    background: #333;
+    margin: 0;
+    padding-bottom: 50px;
+}
+
+h2 {
+    font-size: 50px;
+    color: #fff;
+}
+
+h2:after {
+    display: block;
+    height: 150px;
+    background-color: #fff;
+    content: " ";
+    width: 6px;
+    margin-left: 20px;
+}
+
+.Myself h1 {
+    padding: 50px;
+    padding-bottom: 0;
+    font-size: 50px;
+    color: #fff;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.Myself p {
+    padding: 50px;
+    color: #fff;
+    font-size: 20px;
+    text-align: justify;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* Buttons */
+.Hire, .CV {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-radius: 12px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    margin-left: 50px;
+    margin-bottom: 60px;
+}
+
+.Hire {
+    background: #007faf;
+    color: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(0, 127, 175, 0.75);
+}
+
+.Hire:hover {
+    transform: translateY(-2px);
+    background: transparent;
+    border-color: #333;
+    color: white;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.CV {
+    background: transparent;
+    color: rgba(255, 255, 255);
+    border: 1px solid rgba(255, 255, 255);
+}
+
+.CV:hover {
+    transform: translateY(-2px);
+    background: #007faf;
+    border-color: #007faf;
+    color: white;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Card Profile */
+.card-profile {
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #333;
+    background-repeat: no-repeat;
+    padding-bottom: 150px;
+    padding-top: 150px;
+    background-position: center;
+}
+
+.card {
+    position: relative;
+    width: 300px;
+    height: 400px;
+    transform-style: preserve-3d;
+}
+
+.card .face {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    transition: 2s ease-in-out;
+    transform: perspective(500px) rotateY(0deg);
+}
+
+.card .face.front { background: #ff0; }
+.card:hover .face.front { transform: perspective(500px) rotateY(180deg); }
+
+.card .face.back {
+    background: #3bc2ff;
+    color: #fff;
+    transform: perspective(500px) rotateY(180deg);
+}
+
+.card:hover .face.back { transform: perspective(500px) rotateY(360deg); }
+
+.card .face h7 {
+    font-size: 3em;
+    justify-content: center;
+    text-align: center;
+    text-transform: uppercase;
+    transform: perspective(500px) translateZ(50px);
+}
+
+.Fliping-it {
+    color: white;
+    text-decoration: none;
+    font-size: 2.5em;
+    justify-content: center;
+    text-align: center;
+    text-transform: uppercase;
+    border: 0;
+    outline: none;
+    transform: perspective(500px) translateZ(50px);
+    line-height: 1.1;
+}
+
+.Fliping-it:hover {
+    border: 2px solid #fff;
+    padding: 10px;
+    background: transparent;
+}
+
+/* SVG shape animations */
+.Header__shape {
+    animation-duration: 4s;
+    animation-timing-function: cubic-bezier(.18, 1.17, .03, 1.46);
+    animation-fill-mode: backwards;
+    transform-origin: center;
+    transform-box: fill-box;
+}
+
+.Header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Header__svg {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+    will-change: transform;
+}
+
+.Header__title {
+    font-family: Avenir, Futura, 'Open Sans', 'Gill Sans', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 6vw;
+    margin: 0;
+}
+
+@keyframes bigSquare {
+    from { transform: translateY(10%) rotate(-80deg) scale(0); }
+    to   { transform: translateY(0) rotate(0deg) scale(1); }
+}
+.bigSquare { animation-name: bigSquare; }
+
+@keyframes littleSquare {
+    from { transform: translate(226%, 183%) rotate(140deg) scale(0); }
+    to   { transform: translate(0%, 0%) rotate(0deg) scale(1); }
+}
+.littleSquare { animation-name: littleSquare; }
+
+@keyframes triangle {
+    from { transform: rotate(-140deg) scale(0); }
+    to   { transform: rotate(0deg) scale(1); }
+}
+.triangle { animation-name: triangle; }
+
+@keyframes hoop {
+    from { transform: translate(-160%, -33%) scale(0); }
+    to   { transform: translate(0%, 0%) scale(1); }
+}
+.hoop { animation-name: hoop; }
+
+@keyframes bigCircle {
+    from { transform: scale(0) translate(60%, 3%); }
+    to   { transform: scale(1) translate(0%, 0%); }
+}
+.bigCircle { animation-name: bigCircle; }
+
+@keyframes littleCircle {
+    from { transform: scale(0); }
+    to   { transform: scale(1); }
+}
+.littleCircle { animation-name: littleCircle; }
+
+/* =====================
+   RESPONSIVE BREAKPOINTS
+   ===================== */
+
+/* Tablets */
+@media (max-width: 991px) {
+    header {
+        min-height: 75vh;
+        padding: 60px 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    header {
+        min-height: 75vh;  
+        padding: 60px 16px;
+    }
+
+    .line-1 {
+        white-space: normal; 
+        border-right: none;
+        animation: none;   
+    }
+}
+
+/* Very small phones */
+@media (max-width: 400px) {
+    header {
+        padding: 40px 12px;
+    }
+
+    .social-icons {
+        gap: 12px;
+    }
+
+    .social-icons .icon ion-icon {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+	<title>Connect</title>
+	<link rel="stylesheet" type="text/css" href="css/Page-2.css">
+	
+	 </head>
+	<body>
+	 <section class="expereince">
+          <div id="main">
+               <div class="Expereince">
+        <h1>
+         <a href="Index.html" class="menu-icon-container">
+  	  <img src="img/home-button.png" alt="Home Button" class="menu-icon"/>
+	 </a>
+	</h1>
+         </div>
+        <div class="circle-box">
+        <svg height="402" width="402">
+            <circle r="200" cx="201" cy="200" stroke-width="1px" stroke="gray" fill="none"/>
+            </svg>
+             <svg height="402" width="402">
+            <circle r="200" cx="201" cy="200" stroke-width="2px" stroke="white" fill="none" id="svgcircle"/>
+            </svg>
+            <div>
+          <span id="step1"></span> 
+            <span id="step2"></span>
+           <span id="step3"></span>   
+            <span id="step4"></span>
+            <span id="step5"></span>
+    
+            </div>
+            <div class="user-box" id="userboxx">
+            <div class="user">
+                <img src="img/avatar.svg">
+                <h1>Sushmitha Injeti</h1>
+                <p>Let's Connect</p>
+ 
+                </div>
+            <div class="user">
+                <img src="img/linkedin.png">
+                <h1>LinkedIn</h1>
+               <a href="https://www.linkedin.com/in/sushmitha-injeti-123476284">Communicate &#128279;</a>
+                </div>
+    
+            <div class="user">
+                <img src="img/github-mark-white.png">
+                <h1>Github</h1>
+               <a href="https://github.com/sushmithainjeti">Communicate &#128279;</a>
+                </div>
+            <div class="user">
+                <img src="img/e-mail.png">
+                <h1>Gmail</h1>		
+               <a href="mailto:sushmithainjeti529@gmail.com">Get in touch</a>
+                </div>
+<!--             <div class="user">
+                <img src="img/facebook.png">
+                <h1>Facebook</h1>
+               <a href="Introduction.html">Communicate &#128279;</a>
+                </div> -->
+            </div>
+        </div>
+        </div>     
+        </section>
+		
+	
+		
+		<script>
+        var svgcircle = document.getElementById("svgcircle");
+         var step1 = document.getElementById("step1");  var step2 = document.getElementById("step2");
+             var step3 = document.getElementById("step3");
+             var step4 = document.getElementById("step4");
+             var step5 = document.getElementById("step5");
+            var main = document.getElementById("main");
+            var ub = document.getElementById("userboxx");
+            
+           
+            step1.addEventListener('click',()=>{
+            svgcircle.style.strokeDashoffset="1004";
+                  main.style.backgroundColor= "transparent";
+                ub.style.top="-350px";
+                 });
+             step2.addEventListener('click',()=>{
+            svgcircle.style.strokeDashoffset="753";
+                main.style.backgroundColor= "transparent";   
+                 ub.style.top="-800px";
+                 });
+             step3.addEventListener('click',()=>{
+            svgcircle.style.strokeDashoffset="502";
+                  main.style.backgroundColor= "transparent"; 
+                 ub.style.top="-1250px";
+                 });
+             step4.addEventListener('click',()=>{
+            svgcircle.style.strokeDashoffset="251";
+                   main.style.backgroundColor= "transparent";  
+                 ub.style.top="-1700px";
+                 });
+             step5.addEventListener('click',()=>{
+            svgcircle.style.strokeDashoffset="0";
+                  main.style.backgroundColor= "transparent";  
+                 ub.style.top="100px";
+                 });
+        </script>
+		
+	</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <title>Projects</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/Page-4.css">
+</head>
+<body>
+<section class="project-area">
+    <div class="container">
+        <h1 class="text-uppercase title-h1">Projects</h1>
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="proj-card">
+                    <h4 class="text-uppercase">VerifAI Attendance System</h4>
+                    <span class="text-secondary">React (Vite), Node.js, Express, MongoDB, JWT, face-api.js</span>
+                    <p>Full-stack face-recognition attendance app with Admin, Teacher, and Student roles, live sessions, and CSV export. Stores only AES-256-GCM encrypted face embeddings (no raw images).</p>
+                    <div><a class="proj-link" href="https://github.com/sushmithainjeti/Verifai-Attendance-System" target="_blank" rel="noopener">GitHub</a> <a class="proj-link" href="https://verifaiattendancesystem.vercel.app" target="_blank" rel="noopener">Live Demo</a></div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="proj-card">
+                    <h4 class="text-uppercase">CERN Papers Search Engine</h4>
+                    <span class="text-secondary">Python, FastAPI, OpenSearch, Docker, Kubernetes, GitHub Actions, Prometheus, Grafana</span>
+                    <p>Search app for high-energy physics papers using CERN's Inspire-HEP API. Includes Kubernetes manifests, a GitHub Actions CI/CD pipeline, and Prometheus/Grafana monitoring.</p>
+                    <div><a class="proj-link" href="https://github.com/sushmithainjeti/cern-papers-search" target="_blank" rel="noopener">GitHub</a></div>
+                </div>
+            </div>
+        </div>
+        <h1 class="text-uppercase title-h1">Open Source Contributions</h1>
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="proj-card">
+                    <h4 class="text-uppercase">kueue (Kubernetes SIGs)</h4>
+                    <span class="text-secondary">Kubernetes, KubeRay, YAML · PR #16077</span>
+                    <p>Updated 4 Ray example manifests to Ray 2.55.1 and validated them on a local kind cluster, diagnosing a CoreDNS forwarding fault along the way.</p>
+                    <div><a class="proj-link" href="https://github.com/kubernetes-sigs/kueue/pull/16077" target="_blank" rel="noopener">View PR</a></div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="proj-card">
+                    <h4 class="text-uppercase">ansible-lint (Ansible)</h4>
+                    <span class="text-secondary">Python · PR #5205</span>
+                    <p>Fixed a symlink path-comparison bug in path_inject() that caused a false “PATH altered” warning (issue #5204), verified with reproduction and control cases.</p>
+                    <div><a class="proj-link" href="https://github.com/ansible/ansible-lint/pull/5205" target="_blank" rel="noopener">View PR</a></div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="proj-card">
+                    <h4 class="text-uppercase">InvenioRDM (CERN)</h4>
+                    <span class="text-secondary">Python, Flask, Jinja2, React · PR #3429</span>
+                    <p>Fixed routing bug #3340 for custom deposit routes using dynamic URL resolution (Jinja2 + JavaScript dataset API).</p>
+                    <div><a class="proj-link" href="https://github.com/inveniosoftware/invenio-app-rdm/pull/3429" target="_blank" rel="noopener">View PR</a></div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4">
+                <div class="proj-card">
+                    <h4 class="text-uppercase">invenio-vcs (CERN)</h4>
+                    <span class="text-secondary">Python, Flask, pytest · PR #39</span>
+                    <p>Traced an unhandled 500 error to a decorator-order bug that bypassed error handling and login checks; fixed it and added two regression tests.</p>
+                    <div><a class="proj-link" href="https://github.com/inveniosoftware/invenio-vcs/pull/39" target="_blank" rel="noopener">View PR</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="sticky">
+    <a class="next" href="Page-5.html"><div class="arrow bounce">&#8594;</div></a>
+</div>
+</body>
+</html>
