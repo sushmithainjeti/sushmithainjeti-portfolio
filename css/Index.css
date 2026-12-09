@@ -139,3 +139,46 @@ Final Text Arrival
         transform: translate(-50%, -50%) scale(1); 
     }
 }
+
+/*============
+Get Started button
+============*/
+.name .start-btn {
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 28px;
+    border: 1px solid #00e6e9;
+    border-radius: 50px;
+    color: #00e6e9;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: clamp(14px, 1.6vw, 18px);
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+    opacity: 0;
+    animation: hint_fade_in 0.8s ease 1.4s forwards;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.name .start-btn:hover {
+    background: #00e6e9;
+    color: #000;
+    opacity: 1;
+}
+
+.start-btn .arrow-hint {
+    display: inline-block;
+    margin-left: 6px;
+    animation: arrow_nudge 1.2s ease-in-out infinite;
+}
+
+@keyframes hint_fade_in {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes arrow_nudge {
+    0%, 100% { transform: translateX(0); }
+    50%      { transform: translateX(6px); }
+}
